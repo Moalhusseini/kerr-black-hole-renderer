@@ -2,10 +2,6 @@
 
 A Python ray tracer that shows what a rotating (Kerr) black hole and its accretion disk would look like. It follows light rays backwards from the camera through curved spacetime.
 
-![Flight around the black hole](kerr_flyby.gif)
-
-A still image at higher resolution:
-
 ![Cinematic render](kerr_cinematic.png)
 
 The same scene with Doppler and gravitational shifts switched on. The side of the disk moving towards the camera is brighter, and the side moving away is dimmer and redder.
